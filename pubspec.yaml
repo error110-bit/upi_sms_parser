@@ -1,0 +1,28 @@
+```yaml
+name: upi_sms_parser
+description: A lightweight Dart package for parsing UPI and bank transaction SMS into structured transaction data.
+
+version: 1.0.0
+
+homepage: https://github.com/YOUR_USERNAME/upi_sms_parser
+repository: https://github.com/YOUR_USERNAME/upi_sms_parser
+issue_tracker: https://github.com/YOUR_USERNAME/upi_sms_parser/issues
+
+topics:
+  - upi
+  - sms
+  - parser
+  - payments
+  - fintech
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
+  flutter_test:
+    sdk: flutter
+```
